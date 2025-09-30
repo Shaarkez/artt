@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=0"/>
+    <title>Компания «АРТТЕХНОЛОГИИ»</title>
+    <meta name="keywords" content="Арттехнологии, световое оборудование, звуковое оборудование,
+    театральные кресла, одежда сцены, купить театральное оборудование, купить одежду сцены, все для театра,
+    театр, arttekhnologii, оборудование залов ВКС, оборудование для спортивного комплекса,">
+    <meta name="description" content="В АРТТЕХНОЛОГИИ большой выбор оборудования для сцен театра,
+    спортивных залов, комплексов, площадок">
+    <link rel="stylesheet" href="main.css">
+</head>
+<body>
+    <style>
+        @media (max-width: 768px) {
+    body {
+        font-size: 14px;
+    }
+    
+    .container {
+        padding: 0 10px;
+        max-width: 100%;
+    }
+    
+    h1 {
+        font-size: 80px;
+        padding: 20px 15px;
+        text-align: left;
+    }
+    
+    h2 {
+        font-size: 16px;
+    }
+    
+    p {
+        font-size: 16px;
+    }
+    
+    header .container {
+        flex-direction: row;
+        padding: 15px 0;
+        justify-content: space-between;
+        align-items: center;
+    }
+    
+    .header__ul {
+        flex-direction: row;
+        gap: 15px;
+        margin-top: 0;
+        text-align: right;
+    }
+    
+    .welcome {
+        margin-top: 0;
+        min-height: 300px;
+        height: auto;
+        background-position: top center;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+    }
+    
+    .welcome__text {
+        margin: 0px 0;
+        margin-top: -110px;
+        padding: 15px;
+        width: 50%;
+        height: auto;
+        float: left;
+        text-align: center;
+    }
+    
+    .hummer, .doc, .settings, .svet, .mask {
+        margin: 30px 0;
+        float: none;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+    }
+    
+    .hummer {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .hummer .imghummer {
+        margin: 0;
+        order: 1;
+        flex: 1;
+        margin-left: 50px;
+    }
+    
+    .hummer p {
+        width: 100%;
+        margin: 0;
+        height: auto;
+        float: none;
+        text-align: center;
+        order: 2;
+        flex: 1;
+        margin-right: 25px;
+    }
+    
+    .doc {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .doc .imgdoc {
+        margin: 0;
+        order: 1;
+        flex: 1;
+        margin-left: 50px;
+    }
+    
+    .doc p {
+        width: 100%;
+        margin: 0;
+        height: auto;
+        float: none;
+        text-align: center;
+        order: 2;
+        flex: 1;
+        margin-right: 25px;
+    }
+    
+    .settings {
+        flex-direction: row;
+        align-items: center;
+        gap: 20px;
+    }
+    
+    .settings .imgsettings {
+        margin: 0;
+        order: 1;
+        flex: 1;
+        margin-left: 50px;
+    }
+    
+    .settings p {
+        width: 100%;
+        margin: 0;
+        height: auto;
+        float: none;
+        text-align: center;
+        order: 2;
+        flex: 1;
+        margin-right: 25px;
+    }
+    
+    .svet {
+        flex-direction: column;
+    }
+    
+    .svet .imgsvet {
+        margin: 0 auto;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .svet p {
+        width: 75%;
+        margin: -100px 0 0 150px;
+        height: auto;
+        float: left;
+        text-align: center;
+    }
+    
+    .mask {
+        flex-direction: column;
+    }
+    
+    .mask .imgmask {
+        margin: 0 auto;
+        width: 100%;
+        justify-content: center;
+    }
+    
+    .mask p {
+        width: 75%;
+        margin: -100px 0 0 0;
+        height: auto;
+        float: none;
+        text-align: center;
+    }
+    
+    .imghummer img, .imgdoc img, .imgsettings img, .imgsvet img, .imgmask img {
+        max-width: 100%;
+        height: auto;
+    }
+    
+    .portfolio {
+        margin-top: 0;
+    }
+    
+    footer h4 {
+        font-size: 12px;
+        padding: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    h1 {
+        font-size: 43px;
+        margin-top: 0px;
+        padding: 25px;
+    }
+    
+    .welcome__text {
+        width: 50%;
+    }
+
+    .welcome__text p{
+        font-size: 10px;
+        margin-top: 35px;
+    }
+    
+    .hummer p, .doc p, .settings p, .svet p, .mask p {
+        width: 100%;
+    }
+
+    .doc .imgdoc {
+        margin: 0;
+        order: 1;
+        flex: 1;
+    }
+
+    .hummer .imghummer {
+        margin: 0;
+        order: 1;
+        flex: 1;
+    }
+
+    .settings .imgsettings {
+        margin: 0;
+        order: 1;
+        flex: 1;
+    }
+    
+    .hummer, .doc, .settings {
+        flex-direction: column;
+        gap: 15px;
+        display: flex;
+        align-items: center;
+    }
+    
+    .hummer p, .doc p, .settings p {
+        text-align: center;
+        margin: auto;
+    }
+
+    .mask p, .svet p{
+        font-size: 12px;
+        width: 75%;
+        margin-top: -65px;
+        text-align: center;
+    }
+
+    .svet p{
+        margin-left: 100px;
+    }
+}
+    </style>
+    <header class="header">
+        <div class="container">
+            <img src="img/logo.png" alt="logo">
+            <nav class="header__nav">
+                <ul class="header__ul">
+                    <li class="active"><a href="index.html"><h2>ГЛАВНАЯ</h2></a></li>
+                    <li><a href="2.html"><h2>КОНТАКТЫ</h2></a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main">
+        <div class="container">
+        <section class="welcome">
+                <h1>АРТТЕХНОЛОГИИ</h1>
+                <div class="welcome__text">
+                <p>Компания «АРТТЕХНОЛОГИИ» является прямым поставщиком профессионального светового,
+                    звукового, мультимедийного, механического оборудования, театральных кресел и одежды сцены,
+                    от маленького районного клуба, до большого зала театра, залов ВКС, спортивные комплексы,
+                    залы, площадки более чем от восьмидесяти ведущих мировых производителей.</p>
+                </div>
+        </section>
+        </div>
+    </main>
+    <main class="main2">
+        <div class="container">
+        <section class="hummer">
+            <div class="imghummer">
+            <img src="img/hammer.png" alt="hummer">
+            </div>
+            <p>Мы выполняем полный спектр проектных и монтажных работ на объектах любой сложности.
+                Сдаем объекты с настроенным оборудованием, готовым к работе. Для обеспечения
+                их качества и оперативности в составе компании есть все необходимые специалисты и ресурсы.</p>
+        </section>
+        <section class="doc">
+            <div class="imgdoc">
+            <img src="img/doc.png" alt="document">
+            </div>
+            <p>Проектно-сметный отдел готовит всю необходимую документацию реализации
+                объектов и прохождения государственной экспертизы. Опыт и квалификация
+                наших сотрудников позволяют добиться высокого результата при решении
+                самых непростых задач.</p>
+        </section>
+        
+        <section class="settings">
+            <div class="imgsettings">
+                <img src="img/settings.png" alt="settings">
+            </div>
+            <p>Имеющиеся допуски СРО позволяют нам вести проектные, монтажные и электромонтажные работы. Наши монтажные бригады сдают в кратчайшие сроки объекты любой сложности.</p>
+        </section>
+        <section class="svet">
+            <div class="imgsvet">
+                <img src="img/svet.png" alt="svet">
+            </div>
+            <p>Производственный отдел компании выпускает оборудование для театров,
+                домов культуры, кинотеатров, концертных площадок и клубов, включающее
+                в себя коммутацию, силовое электрическое оборудование, цифровые и
+                аналоговые системы управления постановочным освещением, системы управления
+                механическим оборудованием сцены, а также саму механику сцены.</p>
+        </section>
+        <section class="mask">
+            <div class="imgmask">
+                <img src="img/mask.png" alt="mask">
+            </div>
+            <p>Компания «АРТТЕХНОЛОГИИ» имеет собственное производство по пошиву одежды сцены,
+                которая соответствует всем нормам пожарной безопасности. В составе компании
+                есть также группа разработчиков цифровых систем, которые готовы предложить
+                выход из любых сложных ситуаций, где стандартные решения неприемлемы. Мы 
+                осуществляем прямые поставки звукового, светового и механического оборудования
+                от лидеров индустрии, а также музыкальные инструменты.</p>
+        </section>
+        </div>
+    </main>
+    <main class="portfolio">
+        <div class="container">
+        <section class="portfolio">
+            <h1 style="display: flex; justify-content: center;">ПОРТФОЛИО</h1>
+        </section>
+            <div class="port__1">
+                <img src="img/port1.jpg" alt="Rabota_1">
+                <img src="img/port2.jpg" alt="Rabota_1" style="margin-top: 50px;">
+                <img src="img/port3.jpg" alt="Rabota_1" style="margin-top: 50px;">
+                <img src="img/port4.jpg" alt="Rabota_1" style="margin-top: 50px;">
+                <img src="img/port5.jpg" alt="Rabota_1" style="margin-top: 50px;">
+            </div>
+        </div>
+    </main>
+    <footer class="footer">
+        <h4>ООО "АРТТЕХНОЛОГИИ" | arttekhno1@list.ru </h4>
+    </footer>
+</body>
+</html>

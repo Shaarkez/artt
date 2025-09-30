@@ -1,0 +1,239 @@
+@import url(https://db.onlinewebfonts.com/c/3e5b6f29cdc18d75ec446d4cce2fa3cc?family=Code-Pro-LC);
+@import url(https://myfonts.ru/myfonts?fonts=sansserifcondensedgrotesk2);
+@import url(https://db.onlinewebfonts.com/c/4ecae953427a51e56abeb50c3970c530?family=Solomon-Sans-SemiBold);
+
+body{
+    background-color: #f3f3f3;
+}
+
+h2{
+    font-family: "Code-Pro-LC";
+    font-size: 20px;
+    font-weight: 400;
+}
+
+h1{
+    font-family: 'SansSerifCondensedGrotesk2', arial;
+    font-size: 135px;
+    font-weight: 500;
+    color: #a71012;
+    padding: 50px 50px;
+}
+
+h4{
+    font-family: "Solomon-Sans-SemiBold";
+    font-size: 14px;
+    font-weight: 200;
+    display: flex;
+    justify-content: center;
+}
+
+p{
+    font-family: "Solomon-Sans-SemiBold";
+    font-size: 21px;
+    font-weight: 300;
+    color: #f3f3f3;
+}
+
+a{
+    color: #000000;
+    text-decoration: none;
+}
+
+ul{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+header {
+    padding: 25px 0;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.header__ul{
+    display: flex;
+    gap: 30px;
+}
+
+.header__ul .active{
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.header__ul li{
+    opacity: 0.7;
+}
+
+.header__ul li:hover{
+    opacity: 1;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: scale(1.05);
+}
+
+.container{
+    max-width: 1240px;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 0 15px;
+}
+
+.header .container{
+    padding: 25px 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.welcome {
+    width: 100%;
+    min-height: 500px;
+    height: 60vh;
+    background-image: url(img/welcome.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    margin-top: -100px;
+}
+
+.welcome__text{
+    margin-top: -150px;
+    margin-left: 50px;
+    width: 550px;
+    height: 200px;
+}
+
+.hummer{
+    margin-left: 260px;
+    margin-top: 150px;
+    margin: 0;
+}
+
+.hummer p{
+    color: #000000;
+    text-align: center;
+    width: 400px;
+    height: 280px;
+    margin-top: 0px;
+}
+
+.imghummer{
+    margin-left: 150px;
+}
+
+.doc{
+    margin-left: 260px;
+    margin: 0;
+    float: right;
+}
+
+.doc p{
+    color: #000000;
+    text-align: center;
+    width: 400px;
+    height: 280px;
+    margin-top: -290px;
+}
+
+.imgdoc{
+    float: right;
+    margin-right: 150px;
+    margin-top: -400px;
+}
+
+.settings{
+    margin-left: 260px;
+    margin-top: -250px;
+    margin: 0;
+    float: right;
+}
+
+.settings p{
+    color: #000000;
+    text-align: center;
+    width: 400px;
+    height: 280px;
+    margin-top: -100px;
+}
+
+.imgsettings{
+    float: right;
+    margin-right: 150px;
+    margin-top: -200px;
+}
+
+.svet{
+    margin: 0;
+    margin-top: 150px;
+}
+
+.svet p{
+    color: #000000;
+    text-align: center;
+    width: 900px;
+    height: 100px;
+    float:  right;
+    margin-top: -180px;
+    margin-right: 50px;
+}
+
+.imgsvet{
+    display: flex;
+    margin: 0;
+}
+
+.mask{
+    margin: 0;
+    margin-top: 50px;
+}
+
+.mask p{
+    color: #000000;
+    text-align: center;
+    width: 900px;
+    height: 175px;
+    float:  left;
+    margin-top: -200px;
+    margin-right: 50px;
+}
+
+.imgmask{
+    display: flex;
+    margin: 0;
+}
+
+.portfolio{
+    margin-top: -110px;
+}
+
+.svet, .mask {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.svet:hover, .mask:hover {
+    transform: scale(1.01);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.imghummer img, .imgdoc img, .imgsettings img, .imgsvet img, .imgmask img {
+    transition: transform 0.3s ease;
+}
+.imghummer img:hover, .imgdoc img:hover, .imgsettings img:hover, .imgsvet img:hover, .imgmask img:hover {
+    transform: scale(1.1);
+}
+
+.welcome__2 h1{
+    display: flex;
+    justify-content: flex-start;
+}
+
+.welcome__text__2{
+    color: black;
+}
+
+.port__1{
+    margin-top: -100px;
+}
+
+.portlast{
+    margin-top: 50px;
+}
