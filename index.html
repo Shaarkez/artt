@@ -38,7 +38,7 @@
         font-size: 16px;
     }
     
-    header .container {
+    .header .container {
         flex-direction: row;
         padding: 15px 0;
         justify-content: space-between;
@@ -53,7 +53,6 @@
     }
     
     .welcome {
-        margin-top: 0;
         min-height: 300px;
         height: auto;
         background-position: top center;
@@ -164,7 +163,7 @@
     
     .svet p {
         width: 75%;
-        margin: -100px 0 0 150px;
+        margin: -90px 0 0 150px;
         height: auto;
         float: left;
         text-align: center;
@@ -201,13 +200,33 @@
         font-size: 12px;
         padding: 10px;
     }
+
+    .port__1 {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    margin-top: 0px;
+    }
+        
+    .port__1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    }
+
 }
 
 @media (max-width: 480px) {
     h1 {
-        font-size: 43px;
+        font-weight: 800;
+        font-family: 'Code-Pro-LC';
+        font-size: 27px;
         margin-top: 0px;
-        padding: 25px;
+        padding: 15px;
+    }
+
+    .main .welcome h1 {
+        margin-top: -90px;
     }
     
     .welcome__text {
@@ -216,7 +235,7 @@
 
     .welcome__text p{
         font-size: 10px;
-        margin-top: 35px;
+        margin-top: 39px;
     }
     
     .hummer p, .doc p, .settings p, .svet p, .mask p {
@@ -263,6 +282,170 @@
     .svet p{
         margin-left: 100px;
     }
+
+    .port__1 {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    margin-top: 30px;
+    }
+        
+    .port__1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    }
+
+    .welcome {
+    margin-top: -100px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    min-height: 200px;
+    height: auto;
+    }
+
+    .container{
+        width: auto;
+    }
+
+    .footer{
+        width: auto;
+    }
+
+    .main{
+        width: auto;
+        padding: 0;
+    }
+
+    .header{
+        width: auto;
+    }
+
+    .header .container {
+        flex-direction: row;
+        padding: 15px 0;
+        justify-content: space-between;
+        align-items: center;
+        margin: auto;
+    }
+
+    .container{
+        padding: 0 0;
+    }
+
+}
+    @media (max-width: 400px) {
+
+    h1 {
+        font-family: 'Code-Pro-LC';
+        font-size: 20px;
+        padding: 25px;
+    }
+
+    .main .welcome h1 {
+        margin-top: -110px;
+    }
+    
+    .welcome__text {
+        width: 50%;
+    }
+
+    .welcome__text p{
+        font-size: 10px;
+        margin-top: 40px;
+    }
+    
+    .hummer p, .doc p, .settings p, .svet p, .mask p {
+        width: 100%;
+    }
+
+    .doc .imgdoc {
+        margin: 0;
+        order: 1;
+        flex: 1;
+    }
+
+    .hummer .imghummer {
+        margin: 0;
+        order: 1;
+        flex: 1;
+    }
+
+    .settings .imgsettings {
+        margin: 0;
+        order: 1;
+        flex: 1;
+    }
+    
+    .hummer, .doc, .settings {
+        flex-direction: column;
+        gap: 15px;
+        display: flex;
+        align-items: center;
+    }
+    
+    .hummer p, .doc p, .settings p {
+        text-align: center;
+        margin: auto;
+    }
+
+    .mask p, .svet p{
+        font-size: 12px;
+        width: 75%;
+        margin-top: -50px;
+        text-align: center;
+    }
+
+    .svet p{
+        margin-left: 75px;
+    }
+
+    .port__1 {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 0px;
+    }
+        
+    .port__1 img {
+    width: 100%;
+    height: auto;
+    display: block;
+    }
+
+    .welcome {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 100%;
+    height: auto;
+    }
+}
+
+    @media (max-width: 360px) {
+    h2{
+        font-size: 12px;
+    }
+
+}
+
+    @media (max-width: 320px) {
+    h2{
+        font-size: 10px;
+    }
+
+    .welcome__text p {
+        font-size: 8px;
+        margin-top: 60px;
+    }
+
+    .main .welcome h1 {
+        margin-top: -115px;
+        padding: 0 10px;
+    }
+
 }
     </style>
     <header class="header">
@@ -272,6 +455,7 @@
                 <ul class="header__ul">
                     <li class="active"><a href="index.html"><h2>ГЛАВНАЯ</h2></a></li>
                     <li><a href="2.html"><h2>КОНТАКТЫ</h2></a></li>
+                    <li><a href="https://ltm-music.ru/catalog/"><h2>КАТАЛОГ</h2></a></li>
                 </ul>
             </nav>
         </div>
@@ -344,11 +528,16 @@
             <h1 style="display: flex; justify-content: center;">ПОРТФОЛИО</h1>
         </section>
             <div class="port__1">
-                <img src="img/port1.jpg" alt="Rabota_1">
-                <img src="img/port2.jpg" alt="Rabota_1" style="margin-top: 50px;">
-                <img src="img/port3.jpg" alt="Rabota_1" style="margin-top: 50px;">
-                <img src="img/port4.jpg" alt="Rabota_1" style="margin-top: 50px;">
-                <img src="img/port5.jpg" alt="Rabota_1" style="margin-top: 50px;">
+                <img src="img/port1.jpg" alt="Rabota_1" style="border-radius: 15px;">
+                <img src="img/port2.jpg" alt="Rabota_1" style="margin-top: 15px; border-radius: 15px;">
+                <img src="img/port3.jpg" alt="Rabota_1" style="margin-top: 15px; border-radius: 15px;">
+                <img src="img/port4.jpg" alt="Rabota_1" style="margin-top: 15px; border-radius: 15px;">
+                <img src="img/port5.jpg" alt="Rabota_1" style="margin-top: 15px; border-radius: 15px;">
+                <p style="color: black; text-align: center;">Военно-патриотический лагерь "ВОИН" г.
+                Бердянск, Запорожская область. Февраль 2025 года.
+                Установка, настройка светодиодного экрана, мультимедийного,
+                звукового и светового оборудования. Монтаж механики сцены,
+                театральных кресел.</p>
             </div>
         </div>
     </main>
