@@ -13,7 +13,7 @@ h2{
 }
 
 h1{
-    font-family: 'SansSerifCondensedGrotesk2', arial;
+    font-family: 'SansSerifCondensedGrotesk2', 'Code-Pro-LC';
     font-size: 135px;
     font-weight: 500;
     color: #a71012;
@@ -47,14 +47,24 @@ ul{
 }
 
 header {
-    padding: 25px 0;
+    padding: 90px 0;
     align-items: center;
     justify-content: space-between;
 }
 
-.header__ul{
-    display: flex;
-    gap: 30px;
+.header__ul__2 .active{
+    opacity: 1;
+    transition: opacity 0.3s ease;
+}
+
+.header__ul__2 li{
+    opacity: 0.7;
+}
+
+.header__ul__2 li:hover{
+    opacity: 1;
+    transition: opacity 0.3s ease, transform 0.3s ease;
+    transform: scale(1.05);
 }
 
 .header__ul .active{
@@ -80,10 +90,19 @@ header {
 }
 
 .header .container{
-    padding: 25px 0;
     display: flex;
-    align-items: center;
+    flex-direction: row;
+    padding: 15px 0;
     justify-content: space-between;
+    align-items: center;
+}
+
+.header__ul {
+    display: flex;
+    flex-direction: row;
+    gap: 15px;
+    margin-top: 0;
+    text-align: right;
 }
 
 .welcome {
@@ -94,7 +113,6 @@ header {
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
-    margin-top: -100px;
 }
 
 .welcome__text{
@@ -236,4 +254,12 @@ header {
 
 .portlast{
     margin-top: 50px;
+}
+
+.main .welcome h1 {
+    margin-top: -1px;
+}
+
+.main{
+    width: auto;
 }
